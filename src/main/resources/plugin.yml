@@ -1,0 +1,16 @@
+name: CreeperRain
+version: 1.0.0
+main: com.example.creeperrain.CreeperRainPlugin
+api-version: '1.21'
+description: Creepers fall from the sky periodically.
+author: OpenAI
+
+commands:
+  creeperrain:
+    description: Control Creeper Rain
+    usage: /creeperrain <start|stop|reload>
+
+permissions:
+  creeperrain.admin:
+    description: Allows control of Creeper Rain
+    default: op

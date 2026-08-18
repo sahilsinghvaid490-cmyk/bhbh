@@ -1,0 +1,13 @@
+settings:
+  interval-seconds: 300
+  event-duration-seconds: 30
+  spawn-delay-ticks: 20
+  spawn-height: 25
+  powered-creepers: false
+  spawn-per-player: 1
+
+messages:
+  event-start: "&cCreeper Rain has started!"
+  event-end: "&aCreeper Rain has ended!"
+  stopped: "&aCreeper Rain stopped."
+  reloaded: "&aConfiguration reloaded."
